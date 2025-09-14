@@ -1,0 +1,13 @@
+{
+  "name": "AHT10 Sensor",
+  "description": "Simulação do sensor AHT10 via I2C",
+  "author": "Jose Lobo",
+  "features": ["i2c"],
+  "chip": "custom",
+  "connections": {
+    "VCC": { "type": "power" },
+    "GND": { "type": "ground" },
+    "SDA": { "type": "i2c", "direction": "bidirectional" },
+    "SCL": { "type": "i2c", "direction": "input" }
+  }
+}
